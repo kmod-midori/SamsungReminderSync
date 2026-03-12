@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew assembleDebug 2>&1 | tail -20)",
+      "Bash(./gradlew assembleDebug 2>&1 | tail -10)",
+      "Bash(./gradlew assembleDebug 2>&1 | tail -15)",
+      "Bash(./gradlew compileDebugKotlin 2>&1 | tail -20)",
+      "Bash(./gradlew compileDebugKotlin 2>&1 | tail -30)"
+    ]
+  }
+}
